@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Football Auction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login">
+    <h2>Enter Team Name</h2>
+    <input id="teamInput" placeholder="e.g. Team A">
+    <button onclick="login()">Enter</button>
+  </div>
+  <div id="auction" style="display:none;">
+    <h2 id="welcome"></h2>
+    <div id="playerInfo"></div>
+    <div id="biddingArea">
+      <button onclick="placeBid()">Place Bid</button>
+      <p id="bidStatus"></p>
+    </div>
+    <div id="history"></div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
